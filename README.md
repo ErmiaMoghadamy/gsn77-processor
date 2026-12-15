@@ -90,17 +90,11 @@ The matrix controller generates the control signals for each instruction and tim
 
 | Register | Purpose | Type |
 |----------|---------|------|
-| [name] | [purpose] | [PIPO / SIPO / SISO / PISO] |
+| Ring Counter | Counter | SIPO |
+| Program Counter | Counter | SIPO |
+| Register B | general | - |
+| Register OUT | general | - |
 
----
-
-## Instruction Set
-
-| Opcode | Mnemonic | Description |
-|--------|----------|-------------|
-| [ ] | [ ] | [ ] |
-
----
 
 ## Running the Project
 
